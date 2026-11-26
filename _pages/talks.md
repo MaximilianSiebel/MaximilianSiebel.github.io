@@ -13,6 +13,17 @@ nav_order: 4
 
 <div class="academic-list" markdown="1">
 
+### Learning Differential Equations from Data: Statistical Perspectives on Nonlinear Inverse Problems
+
+<span class="event-tag">Invited seminar</span> Research Seminar, Technical University Ilmenau · November 2026
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2026/Ilmenau_2026.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Parameter Estimation for Matérn Random Fields from Local Measurements
 
 <span class="event-tag">Conference talk</span> 35th European Meeting of Statisticians, Lugano, Switzerland · August 2026

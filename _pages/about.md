@@ -6,7 +6,7 @@ subtitle: Statistical inverse problems · Bayesian nonparametrics · PDE-constra
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: me.jpg
   image_circular: true
   more_info: >
     <p>Humboldt-Universität zu Berlin</p>
