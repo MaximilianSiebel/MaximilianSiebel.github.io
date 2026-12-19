@@ -5,8 +5,12 @@
   --global-hover-color: #0b5e9c;
 }
 
-.post-header > .post-title:has(+ .desc) {
+.post-header > .post-title:has(+ .desc),
+#navbar a.navbar-brand.title {
   font-family: "Times New Roman", Times, serif;
+}
+
+.post-header > .post-title:has(+ .desc) {
   font-variant-caps: small-caps;
 }
 
