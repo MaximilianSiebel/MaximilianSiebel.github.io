@@ -96,6 +96,49 @@ html[data-theme="dark"] {
   font-size: 0.92rem;
 }
 
+.supervision-list > ul,
+.teaching-experience > ul {
+  margin: 0.85rem 0 1.95rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.supervision-list li::marker,
+.teaching-experience li::marker {
+  color: var(--global-theme-color);
+}
+
+.supervision-list li + li,
+.teaching-experience ul ul li + li {
+  margin-top: 0.65rem;
+}
+
+.teaching-experience > ul > li + li {
+  margin-top: 1.5rem;
+}
+
+.teaching-experience h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.teaching-experience ul ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  list-style: circle;
+}
+
+.teaching-experience li a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.teaching-meta {
+  color: var(--global-text-color-light);
+  font-size: 0.86rem;
+}
+
 .event-tag,
 .supervision-note {
   display: inline-block;
