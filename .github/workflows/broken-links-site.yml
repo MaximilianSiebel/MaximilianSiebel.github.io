@@ -27,7 +27,11 @@ jobs:
       - name: Build site
         run: bundle exec jekyll build
       - name: Check links
-        uses: lycheeverse/lychee-action@v2.0.2
-        with:
-          fail: true
-          args: --offline --root-dir "${{ github.workspace }}/_site" --no-progress '_site/**/*.html'
+        run: |
+          lychee_dir="$(mktemp -d "$RUNNER_TEMP/lychee.XXXXXX")"
+          archive="lychee-x86_64-unknown-linux-gnu"
+          curl --fail --silent --show-error --location --retry 3 \
+            --output "$lychee_dir/lychee.tar.gz" \
+            "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/$archive.tar.gz"
+          tar -xzf "$lychee_dir/lychee.tar.gz" -C "$lychee_dir" --strip-components=1 "$archive/lychee"
+          "$lychee_dir/lychee" --offline --root-dir "$GITHUB_WORKSPACE/_site" --no-progress '_site/**/*.html'
