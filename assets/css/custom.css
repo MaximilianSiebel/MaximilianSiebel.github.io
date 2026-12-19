@@ -1,11 +1,12 @@
 /* Maximilian Siebel — site-specific design layer */
 :root {
-  font-size: 106.25%;
+  font-size: 118.75%;
   --global-theme-color: #123b63;
   --global-hover-color: #0b5e9c;
 }
 
 .post-header > .post-title:has(+ .desc) {
+  font-family: "Times New Roman", Times, serif;
   font-variant-caps: small-caps;
 }
 
