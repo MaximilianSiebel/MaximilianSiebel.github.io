@@ -8,8 +8,6 @@ nav_order: 5
 calendar: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-
 ## Supervision
 
 - **Master's thesis** — _Parameter estimation for semilinear stochastic partial differential equations from local measurements_, Yves Just, Heidelberg University, 2025.<br>

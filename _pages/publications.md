@@ -7,8 +7,6 @@ nav: true
 nav_order: 3
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-
 {% include bib_search.liquid %}
 
 <div class="publications" markdown="1">

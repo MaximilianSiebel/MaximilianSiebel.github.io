@@ -36,8 +36,6 @@ latest_posts:
   }
 </style>
 
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-
 I am a postdoctoral researcher in the Stochastics group at
 [Humboldt-Universität zu Berlin](https://www.hu-berlin.de), working with
 [Markus Reiß](https://www.mathematik.hu-berlin.de/de/forschung/forschungsgebiete/stochastik/stoch-employees/mreiss).

@@ -33,6 +33,7 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
+  - assets/css/custom.css
   - package.json
   - package-lock.json
   - purgecss.config.js
@@ -99,6 +100,7 @@ kramdown:
 
 sass:
   style: compressed
+  load_paths: [assets/css]
 
 jekyll-minifier:
   compress_javascript: false

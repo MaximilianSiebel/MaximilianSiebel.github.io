@@ -1,10 +1,12 @@
----
----
-
 /* Maximilian Siebel — site-specific design layer */
 :root {
+  font-size: 106.25%;
   --global-theme-color: #123b63;
   --global-hover-color: #0b5e9c;
+}
+
+.post-header > .post-title:has(+ .desc) {
+  font-variant-caps: small-caps;
 }
 
 html[data-theme="dark"] {

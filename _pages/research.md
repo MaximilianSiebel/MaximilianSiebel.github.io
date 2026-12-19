@@ -7,8 +7,6 @@ nav: false
 nav_order: 2
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-
 My research develops statistical methods for recovering complex, often infinite-dimensional objects from indirect and noisy observations. A recurring theme is to understand what remains statistically reliable when the forward model, the noise distribution, or parts of the observation mechanism are only approximately known.
 
 <div class="research-grid">

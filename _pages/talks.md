@@ -7,8 +7,6 @@ nav: true
 nav_order: 4
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-
 ## 2026
 
 <div class="academic-list" markdown="1">

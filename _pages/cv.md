@@ -7,8 +7,6 @@ nav_order: 6
 description: Academic curriculum vitae.
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-
 {% capture cv_exists %}{% file_exists assets/pdf/CV_Maximilian_Siebel.pdf %}{% endcapture %}
 {% if cv_exists == 'true' %}
 
