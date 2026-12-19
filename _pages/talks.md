@@ -28,21 +28,56 @@ Slides (PDF)
 
 <span class="event-tag">Conference talk</span> 35th European Meeting of Statisticians, Lugano, Switzerland · August 2026
 
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2026/EMS26_MSiebel_talk.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Posterior Contraction under Misspecification and Heteroscedasticity in Nonlinear Inverse Problems
 
 <span class="event-tag">Conference talk</span> Dynstoch 2026, Gothenburg, Sweden · June 2026
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2026/dynstoch26.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
 
 ### Posterior Contraction under Misspecification and Heteroscedasticity in Nonlinear Inverse Problems
 
 <span class="event-tag">Conference talk</span> NordStat 2026, Helsinki, Finland · June 2026
 
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2026/nordstat26.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Heteroscedasticity and Mild Misspecification in Nonlinear Statistical Inverse Problems
 
 <span class="event-tag">Invited seminar</span> Research Seminar, Humboldt-Universität zu Berlin · January 2026
 
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2026/Reiß_2026.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Heteroscedasticity and Mild Misspecification in Nonlinear Statistical Inverse Problems
 
 <span class="event-tag">Invited seminar</span> Research Seminar, Freie Universität Berlin · January 2026
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2026/Schillings_2026.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
 
 </div>
 
@@ -54,17 +89,45 @@ Slides (PDF)
 
 <span class="event-tag">Invited seminar</span> Scientific Computing Seminar, Heidelberg University · December 2025
 
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2025/Scheichl_2025.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Convergence Rates for the Maximum A Posteriori Estimator in PDE-Regression Models with Random Design
 
 <span class="event-tag">Conference talk</span> Stochastic Partial Differential Equations: Statistics Meets Numerics, Institut Mittag-Leffler, Sweden · June 2025
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2025/Stockholm_2025.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
 
 ### Convergence Rates for the Maximum A Posteriori Estimator in PDE-Regression Models with Random Design
 
 <span class="event-tag">Conference talk</span> German Probability and Statistics Days, Dresden, Germany · March 2025
 
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2025/GPSD_2025.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Estimating Differential Equations in the Presence of Stochastic Noise - A Mathematical Perspective
 
 <span class="event-tag">Invited seminar</span> Cosmology Discussion Seminar, Heidelberg University · January 2025
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2025/Bartelmann_2025.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
 
 </div>
 
@@ -76,17 +139,56 @@ Slides (PDF)
 
 <span class="event-tag">Invited seminar</span> Seminar AG Stochastik, Karlsruhe Institute of Technology · November 2024
 
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2024/KIT_2024.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Convergence Rates for the Maximum A Posteriori Estimator in PDE-Regression Models with Random Design
 
 <span class="event-tag">Workshop talk</span> Statistical Aspects of Non-Linear Inverse Problems, University of Cambridge, UK · September 2024
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2024/Cam_2024.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
 
 ### Nonparametric Estimation of Ordinary Differential Equations
 
 <span class="event-tag">Conference talk</span> Bernoulli–IMS 11th World Congress in Probability and Statistics, Bochum, Germany · August 2024
 
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2024/Bochum_2024.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
+### Statistical Inference: Regression Models Driven by Differential Equations
+
+<span class="event-tag">Workshop talk</span> 11th HKMetrics Workshop, Heidelberg, Germany · July 2024
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2024/HKM_pres_2024.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
+
 ### Multiplicative Deconvolution under Unknown Error Distribution
 
 <span class="event-tag">Invited seminar</span> Stochastics Seminar, Aarhus University, Denmark · May 2024
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2024/Aarhus_2024.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
 
 </div>
 
@@ -97,6 +199,13 @@ Slides (PDF)
 ### Statistical Inference: Regression Models Driven by Differential Equations
 
 <span class="event-tag">Invited seminar</span> PIK FutureLab “AI in the Anthropocene”, Potsdam · September 2023
+
+<a class="slides-button"
+   href="{{ '/assets/pdf/talks/2023/PIK_2023.pdf' | relative_url }}"
+   target="_blank"
+   rel="noopener">
+Slides (PDF)
+</a>
 
 ### Statistical Inverse Problems: PDE-Constrained Regression Models
 
