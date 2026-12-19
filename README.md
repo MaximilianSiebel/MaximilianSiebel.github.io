@@ -4,15 +4,15 @@ This site uses Jekyll and [al-folio](https://github.com/alshedivat/al-folio). Th
 
 ## Edit the site
 
-| Directory        | Contents                                                                   |
-| ---------------- | -------------------------------------------------------------------------- |
-| `_pages/`        | About, research, publications, talks, teaching, CV, news, and the 404 page |
-| `_news/`         | Announcements used on the home and news pages                              |
-| `_bibliography/` | Publication entries in `papers.bib`                                        |
-| `_data/`         | Social and contact links in `socials.yml`                                  |
-| `assets/`        | Profile photo, talks PDFs, and site-specific CSS                           |
+| Directory        | Contents                                                               |
+| ---------------- | ---------------------------------------------------------------------- |
+| `_pages/`        | About, research, publications, talks, teaching, news, and the 404 page |
+| `_news/`         | Announcements used on the home and news pages                          |
+| `_bibliography/` | Publication entries in `papers.bib`                                    |
+| `_data/`         | Social and contact links in `socials.yml`                              |
+| `assets/`        | Profile photo, talks PDFs, and site-specific CSS                       |
 
-Add the full CV at `assets/pdf/CV_Maximilian_Siebel.pdf`. The CV page shows the download link when the file is present.
+The CV icon links directly to `assets/pdf/CV_Maximilian_Siebel.pdf`. Its target is configured in `_data/socials.yml`.
 
 ## Preview locally
 

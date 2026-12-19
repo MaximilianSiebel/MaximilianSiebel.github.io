@@ -56,5 +56,4 @@ undertook research visits at the University of Cambridge.
 
 <div class="quick-links" aria-label="Quick links">
   <a href="{{ '/publications/' | relative_url }}">Publications</a>
-  <a href="{{ '/cv/' | relative_url }}">CV</a>
 </div>
